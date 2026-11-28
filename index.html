@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>حاسبة معدل الطالب</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>📊 حاسبة معدل الطالب</h1>
+    <p class="hint">اكتب درجة كل مادة من 100</p>
+
+    <div id="subjects" class="subjects"></div>
+
+    <button id="addSubjectBtn" class="secondary">+ إضافة مادة</button>
+    <button id="calcBtn">احسب المعدل</button>
+
+    <div id="result" class="result hidden">
+      <p>مجموع الدرجات: <span id="total"></span></p>
+      <p>المعدل: <span id="average"></span>%</p>
+      <p id="grade" class="grade"></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
